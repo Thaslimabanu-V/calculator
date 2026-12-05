@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:05.12.26
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -19,10 +19,57 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple JavaScript Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h2>THASLIMA  Calculator</h2>
 
+        <div class="screen">
+            <div id="input" class="input">0</div>
+            <div id="result" class="result">0</div>
+        </div>
+
+        <div class="buttons">
+            <button class="operator clear" onclick="clearScreen()">C</button>
+            <button class="operator" onclick="deleteLast()">DEL</button>
+            <button class="operator" onclick="chooseOperator('/')">÷</button>
+            <button class="operator" onclick="chooseOperator('*')">×</button>
+
+            <button onclick="addNumber('7')">7</button>
+            <button onclick="addNumber('8')">8</button>
+            <button onclick="addNumber('9')">9</button>
+            <button class="operator" onclick="chooseOperator('-')">−</button>
+
+            <button onclick="addNumber('4')">4</button>
+            <button onclick="addNumber('5')">5</button>
+            <button onclick="addNumber('6')">6</button>
+            <button class="operator" onclick="chooseOperator('+')">+</button>
+
+            <button onclick="addNumber('1')">1</button>
+            <button onclick="addNumber('2')">2</button>
+            <button onclick="addNumber('3')">3</button>
+            <button class="equals" onclick="calculate()">=</button>
+
+            <button class="zero" onclick="addNumber('0')">0</button>
+            <button onclick="addDecimal()">.</button>
+        </div>
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+```
 
 ## OUTPUT
-
+![alt text](image.png)
 
 ## RESULT
 
